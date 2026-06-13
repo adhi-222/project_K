@@ -21,7 +21,7 @@ void init_intitalization(AddressBook *addressbook)  //reading contacts from file
 
         for (int i = 0; i < addressbook->contact_count; i++)   //reading contacts
         {
-            fscanf(fp, " %31[^,], %10[^,], %34[^\n]\n", 
+  (fp, " %31[^,], %10[^,], %34[^\n]\n", 
                 addressbook->contact_details[i].Name,
                 addressbook->contact_details[i].Mobile_number,
                 addressbook->contact_details[i].Mail_ID);
